@@ -622,7 +622,7 @@ def main():
     -webkit-background-clip: text;
     -webkit-text-fill-color: transparent;
 '>
-📄 Welcome to AIRecruiter AI
+📄 Welcome to AIRecruiter
 </h1>
 """, unsafe_allow_html=True)
         st.subheader("Your AI-powered hiring assistant")
